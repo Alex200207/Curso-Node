@@ -28,6 +28,9 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "cron": "^4.4.0"
+    "cron": "^4.4.0",
+    "dotenv": "^18.0.10",
+    "env-var": "^8.0.0",
+    "install": "^0.13.0"
   }
 }

@@ -1,5 +1,5 @@
-import { ServerApp } from './presentation/server';
-
+// import { ServerApp } from './presentation/server';
+import { envs } from './config/plugins/envs.plugins';
 export const name: string = 'Alex';
 
 console.log(`Hello, ${name}!`);
@@ -9,5 +9,6 @@ console.log(`Hello, ${name}!`);
 })();
 
 function main() {
-  ServerApp.start();
+  // ServerApp.start();
+  console.log(envs)
 }
